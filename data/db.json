@@ -1,0 +1,191 @@
+{
+  "users": [
+    {
+      "_id": "admin-sde-id",
+      "name": "Dev Admin",
+      "email": "admin@findmytutor.com",
+      "password": "$2a$10$wIu0mQn7hH6WcI.J0pA7beEqvunl.K9sZ/tq39vUvI8lH8Sae0VlW",
+      "role": "admin",
+      "phone": "9876543210",
+      "createdAt": "2026-05-22T15:23:38.220Z"
+    },
+    {
+      "_id": "tutor-1-id",
+      "name": "Rajesh Kumar",
+      "email": "rajesh@findmytutor.com",
+      "password": "$2a$10$wIu0mQn7hH6WcI.J0pA7beEqvunl.K9sZ/tq39vUvI8lH8Sae0VlW",
+      "role": "tutor",
+      "phone": "9876543211",
+      "createdAt": "2026-05-22T15:23:38.220Z"
+    },
+    {
+      "_id": "tutor-2-id",
+      "name": "Priya Sharma",
+      "email": "priya@findmytutor.com",
+      "password": "$2a$10$wIu0mQn7hH6WcI.J0pA7beEqvunl.K9sZ/tq39vUvI8lH8Sae0VlW",
+      "role": "tutor",
+      "phone": "9876543212",
+      "createdAt": "2026-05-22T15:23:38.221Z"
+    },
+    {
+      "_id": "tutor-3-id",
+      "name": "Anjali Gupta",
+      "email": "anjali@findmytutor.com",
+      "password": "$2a$10$wIu0mQn7hH6WcI.J0pA7beEqvunl.K9sZ/tq39vUvI8lH8Sae0VlW",
+      "role": "tutor",
+      "phone": "9876543213",
+      "createdAt": "2026-05-22T15:23:38.221Z"
+    },
+    {
+      "_id": "student-1-id",
+      "name": "Arun V",
+      "email": "arun@student.com",
+      "password": "$2a$10$wIu0mQn7hH6WcI.J0pA7beEqvunl.K9sZ/tq39vUvI8lH8Sae0VlW",
+      "role": "student",
+      "phone": "9000011111",
+      "createdAt": "2026-05-22T15:23:38.221Z"
+    }
+  ],
+  "tutorProfiles": [
+    {
+      "_id": "profile-1-id",
+      "userId": "tutor-1-id",
+      "qualification": "M.Sc. Mathematics, 8 years teaching CBSE & ICSE",
+      "subjects": [
+        "Maths",
+        "IIT-JEE Maths",
+        "Calculus"
+      ],
+      "experience": 8,
+      "fees": 1500,
+      "teachingMode": "both",
+      "address": "12, Gandhi Nagar, 2nd Main Road",
+      "area": "Tambaram",
+      "city": "Chennai",
+      "pincode": "600045",
+      "about": "Experienced Maths tutor specialized in board preparations and creative problem solving techniques. Providing focused attention and weekly examinations to improve student problem stamina.",
+      "languages": [
+        "English",
+        "Tamil",
+        "Hindi"
+      ],
+      "availability": "Weekdays 5 PM - 8 PM",
+      "availabilityStatus": "available",
+      "profileImage": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=150&auto=format&fit=crop&q=70",
+      "rating": 4.8,
+      "reviewCount": 2,
+      "createdAt": "2026-05-22T15:23:38.221Z"
+    },
+    {
+      "_id": "profile-2-id",
+      "userId": "tutor-2-id",
+      "qualification": "B.Tech Engineering, IIT Madras",
+      "subjects": [
+        "Physics",
+        "Mechanics",
+        "Chemistry"
+      ],
+      "experience": 4,
+      "fees": 2000,
+      "teachingMode": "online",
+      "address": "73, Lake View Road, Velachery",
+      "area": "Velachery",
+      "city": "Chennai",
+      "pincode": "600042",
+      "about": "Conceptual Physics classes starting from basic foundation to advanced entrance exam levels. Focuses on physical concepts, experiments demonstrations, and practical examples.",
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "availability": "Saturday & Sunday 10 AM - 4 PM",
+      "availabilityStatus": "available",
+      "profileImage": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=70",
+      "rating": 4.5,
+      "reviewCount": 1,
+      "createdAt": "2026-05-22T15:23:38.221Z"
+    },
+    {
+      "_id": "profile-3-id",
+      "userId": "tutor-3-id",
+      "qualification": "M.A. English Literature, UGC NET Certified",
+      "subjects": [
+        "English Literature",
+        "Grammar",
+        "Communication Skills"
+      ],
+      "experience": 6,
+      "fees": 1200,
+      "teachingMode": "home",
+      "address": "4A, Residency Colony, Anna Nagar",
+      "area": "Anna Nagar",
+      "city": "Chennai",
+      "pincode": "600040",
+      "about": "I offer personalised lessons designed to build language confidence. I have taught children and adults, preparing them for academic Excellence and corporate confidence.",
+      "languages": [
+        "English",
+        "Tamil"
+      ],
+      "availability": "Mon, Wed, Fri 4 PM - 7 PM",
+      "availabilityStatus": "available",
+      "profileImage": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&auto=format&fit=crop&q=70",
+      "rating": 4.9,
+      "reviewCount": 3,
+      "createdAt": "2026-05-22T15:23:38.221Z"
+    }
+  ],
+  "inquiries": [
+    {
+      "_id": "inq-1-id",
+      "studentId": "student-1-id",
+      "studentName": "Arun V",
+      "studentEmail": "arun@student.com",
+      "studentPhone": "9000011111",
+      "tutorId": "tutor-1-id",
+      "subject": "Maths",
+      "message": "Hi, I am looking for a CBSE Class 12 Maths tutor. Can we connect for a demo?",
+      "status": "pending",
+      "createdAt": "2026-05-22T15:23:38.221Z"
+    }
+  ],
+  "reviews": [
+    {
+      "_id": "rev-1-id",
+      "studentId": "student-1-id",
+      "studentName": "Arun V",
+      "tutorId": "tutor-1-id",
+      "rating": 5,
+      "comment": "Excellent mathematics lessons. My grades improved remarkably in the pre-boards! Highly recommended.",
+      "createdAt": "2026-05-22T15:23:38.221Z"
+    },
+    {
+      "_id": "rev-2-id",
+      "studentId": "student-1-id",
+      "studentName": "Arun V",
+      "tutorId": "tutor-2-id",
+      "rating": 4,
+      "comment": "Very intuitive explanation of Physics problems. Practical demos were excellent.",
+      "createdAt": "2026-05-22T15:23:38.221Z"
+    }
+  ],
+  "favorites": [],
+  "requirements": [
+    {
+      "_id": "req-1-id",
+      "studentId": "student-1-id",
+      "studentName": "Arun V",
+      "studentPhone": "9000011111",
+      "studentEmail": "arun@student.com",
+      "subject": "Maths",
+      "grade": "Class 10 CBSE",
+      "budget": 1500,
+      "timing": "Evening 6 PM - 8 PM",
+      "area": "Tambaram",
+      "city": "Chennai",
+      "pincode": "600045",
+      "teachingMode": "both",
+      "notes": "Need help with quadratic equations and statistics board coaching.",
+      "createdAt": "2026-05-22T15:23:38.221Z"
+    }
+  ],
+  "messages": []
+}

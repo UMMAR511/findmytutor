@@ -1,0 +1,6 @@
+{
+  "name": "FindMyTutor",
+  "description": "A location-based tutor discovery platform matching students with tutors nearby.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
